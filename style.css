@@ -1,0 +1,232 @@
+/* ========= RESET ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e3f2fd, #fce4ec);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* ========= CONTAINER ========= */
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 35px;
+  border-radius: 20px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #0d47a1, #e91e63);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+h2 {
+  margin-top: 20px;
+  text-align: center;
+  color: #0d47a1;
+  font-size: 1.6rem;
+}
+
+/* ========= FORM ========= */
+
+form {
+  margin-bottom: 25px;
+}
+
+.input-group {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cfd8dc;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  transition: 0.2s ease;
+  font-size: 1rem;
+}
+
+input:focus,
+select:focus {
+  border-color: #1565c0;
+  box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.25);
+  outline: none;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(90deg, #1976d2, #ec407a);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1.05rem;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.add-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* ========= TABLE ========= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+thead {
+  background: linear-gradient(90deg, #90caf9, #f48fb1);
+}
+
+th {
+  padding: 14px;
+  font-weight: 700;
+  color: #0d47a1;
+  font-size: 1rem;
+}
+
+td {
+  padding: 14px;
+  text-align: center;
+  color: #37474f;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+tr:hover {
+  background: rgba(187, 222, 251, 0.4);
+  transition: 0.2s ease-in-out;
+}
+
+/* ========= BUTTONS ========= */
+
+.delete-btn {
+  padding: 6px 12px;
+  background: #ef5350;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #d32f2f;
+  transform: scale(1.05);
+}
+
+.edit-btn {
+  padding: 6px 12px;
+  background: #42a5f5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.edit-btn:hover {
+  background: #1e88e5;
+  transform: scale(1.05);
+}
+
+/* ========= MODAL ========= */
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+}
+
+.modal-content {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  width: 360px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.5s ease;
+}
+
+.save-btn {
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  color: white;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.2s ease;
+}
+
+.save-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.close-btn {
+  margin-top: 10px;
+  background: #b0bec5;
+  color: white;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #90a4ae;
+  transform: scale(1.03);
+}
